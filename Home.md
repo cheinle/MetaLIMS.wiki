@@ -23,7 +23,7 @@ MetaLIMS is capable of storing sample meta-data for sample collection and downst
 ## How do I get started?    
 
 1) To start, please use the following documentation to decide which installation manual to use [Installation Decision Tree](https://github.com/cheinle/MetaLIMS/wiki/installation-decision-tree)  
-<img src="https://docs.google.com/drawings/d/18nvQsv37nzHn4TGkGvZKSUTyw7hyXd4cNDNpgQ-VW2M/pub?w=480&amp;h=360">   
+<img src="https://docs.google.com/drawings/d/176XnULctk8cexyHv56Ab18k-bo8N_ACGxjQB0Z1fARk/pub?w=480&amp;h=360">   
 
 If you are wanting to quickly view a MetaLIMS demo, please consider [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and choose to install MetaLIMS demo when prompted.    
 
