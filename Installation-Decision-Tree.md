@@ -6,6 +6,6 @@
 * **[MetaLIMS v2.0 Full Manual Installation ](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Full-Manual-Installation)** - For experienced unix users and web-developers. Allows installation to be tailored to specific users' OS and application set-up and filesystem
 
 
-<img src="https://docs.google.com/drawings/d/18nvQsv37nzHn4TGkGvZKSUTyw7hyXd4cNDNpgQ-VW2M/pub?w=960&amp;h=720">
+<img src="https://docs.google.com/drawings/d/176XnULctk8cexyHv56Ab18k-bo8N_ACGxjQB0Z1fARk/pub?w=960&amp;h=720">
 
 _Note: If full installation users are using Ubuntu 16, users should be able to use instructions from [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) starting at 'Install Lamp Stack (Optional)' to automate lamp installation and MetaLIMS deployment. User must have sudo rights for install._
