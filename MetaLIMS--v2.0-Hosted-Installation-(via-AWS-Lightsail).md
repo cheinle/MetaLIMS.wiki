@@ -136,7 +136,7 @@ Type in the password you just entered in the pink screen and press enter. This w
 * Answer No for Change password for root?    
 
 (You will only answer no, because you just set this password on the initial set-up for mysql in pink)    
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/path_to_webroot.PNG]]
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/change_password_for_root_question.PNG]]
 
 
 * Answer Y for Remove anonymous Users?    
