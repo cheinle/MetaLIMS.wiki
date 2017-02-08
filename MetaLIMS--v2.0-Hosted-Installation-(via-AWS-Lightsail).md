@@ -273,7 +273,7 @@ Go to https://amazonlightsail.com/ and login
 
 *    Click on Create Snapshot    
 
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/create_snapshots.PNG]]
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/create_snapshot.PNG]]
 
 *    Wait while snapshot is created   
 
