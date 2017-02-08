@@ -210,7 +210,7 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 *    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, use up arrow to scroll to the top of the page and make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi metalims.sh)
 *    Press Esc, then type wq and enter to save and quit   
     
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/save_quit.PNG]]
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/save_quit_metalims.PNG]]
 
 *    Type source metalims.sh and press enter  
 
