@@ -249,6 +249,7 @@ Select any new password and press enter. This will be your new password for your
 *    View MetaLIMS
 
 Using Public IP address found on your instance main page, go to your browser and type - 
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/public_ip.PNG]]    
 
 http://[public ip]/MetaLIMS/login.php   
 
