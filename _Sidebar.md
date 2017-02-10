@@ -12,5 +12,8 @@
 *    [MetaLIMS v2.0 Manual For Developers](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Developers)
 
 ## Misc   
-*    [metalims.sh](https://github.com/cheinle/MetaLIMS/wiki/metalims.sh)
 *    [lamp.sh](https://github.com/cheinle/MetaLIMS/wiki/lamp.sh)
+*    [apache_ssl_14.sh](https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_14.sh)
+*    [apache_ssl_16.sh](https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh)
+*    [metalims.sh](https://github.com/cheinle/MetaLIMS/wiki/metalims.sh)
+
