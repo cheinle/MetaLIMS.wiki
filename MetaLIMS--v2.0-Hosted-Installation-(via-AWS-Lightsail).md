@@ -34,7 +34,7 @@ You should now be logged in and on the Amazon Lightsail homepage
 
 Amazon Lightsail comes with many preconfigured AMI's to choose from to help you quickly get set-up and running. We will only explore Ubuntu 16.04 LTS. 
 
-* Ubuntu 16.04 LTS - pre-configured OS using Ubuntu 16.04 LTS. Uses traditional Ubuntu filesystem. (You will need to install LAMP stack and recommended to use MetaLIMS's lamp.sh script. Instructions in next step [Install LAMP Stack](#install-lamp-stack))     
+* Ubuntu 16.04 LTS - pre-configured OS using Ubuntu 16.04 LTS. Uses traditional Ubuntu file system. (You will need to install LAMP stack and recommended to use MetaLIMS's lamp.sh script. Instructions in next step [Install LAMP Stack](#install-lamp-stack))     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/awi_ubuntu1604LTS.PNG]]
 
@@ -45,13 +45,13 @@ For demo purposes we recommend selecting the cheapest plan at $5/month which wil
 
 * Name your instance
 Suggestion: Use default name.   
-Currently Lightsail is only available in US regions. However, we did not see any performance issuses using in Singapore. 
+Currently Lightsail is only available in US regions. However, we did not see any performance issues using in Singapore. 
 
 * Click Create   
 
 Once you click create you will wait as your instance is created for you. Once it is ready, instance will appear under 'Resources' and text saying that it is running
 
-* Click on vertical elipses to bring up the menu for your instance    
+* Click on vertical ellipses to bring up the menu for your instance    
 * Click on 'manage'        
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/manage_image.PNG]]
@@ -69,7 +69,7 @@ To use MetaLIMS on the Ubuntu 16.04 LTS AMI, you must now install build a comple
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/connect_ssh.PNG]]
 
-You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'Ubuntu'. You are currently in your home directory. We will be creating a file named lamp.sh and inputting the contents of the MetaLIMS file of the same name (lamp.sh). This installation is interactive.     
+You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'ubuntu'. You are currently in your home directory. We will be creating a file named lamp.sh and inputting the contents of the MetaLIMS file of the same name (lamp.sh). This installation is interactive.     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/ubuntu_welcome.PNG]]
 
@@ -168,14 +168,11 @@ This is optional but recommended for new systems and is meant as an optional add
 
 Tutorial will contain less screenshots as it assumes you have this knowledge from the previous section.         
 
-This information is based on Digital Ocean's tutorials: https://www.digitalocean.com/community/tutorials/how-to-create-a- self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites    
+This information is based on Digital Ocean's tutorials: https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites    
 
 *   Connect again to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
 
-You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user named 'ubuntu'. You are currently in your home directory. We will be creating a file named apache_ssl_16.sh and inputting the contents of the Apache SSL file 'apache_ssl_16.sh' found on the MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh). This installation is interactive.     
-
 *     Create a file named apache_ssl_16.sh
-
 
 We will be creating a file using the text editor called vi   
 _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
