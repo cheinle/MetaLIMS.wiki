@@ -4,7 +4,7 @@ _Note: Installation scripts requires sudo user privileges to run. This requireme
 * [Sign-up for AWS Lightsail](#signup-aws-lightsail) 							
 * [Choose From Pre-configured AMI](#ami)
 * [Install LAMP Stack](#install-lamp-stack)
-* [Create a Self-Signed SSL Certificate for Apache (optional)](#create-self-signed-ssl-certificate-apache-optional)
+* [Create a Self-Signed SSL Certificate for Apache (optional)](#create-a-self-signed-ssl-certificate-for-apache-optional)
 * [Install MetaLIMS](#install-metalims)
 * [Back-up Instance](#backup-instance)
 * [Restore Instance](#restore-instance)
@@ -161,14 +161,14 @@ Type in the password you just entered in the pink screen and press enter. This w
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/lamp_install_success.PNG]]    
 
 *   Close window using normal Windows or Mac methods    
+  
+# Create a Self-Signed SSL Certificate for Apache (optional)    
 
-# Create a Self-Signed SSL Certificate for Apache (optional)
-This is optional but recommended for new systems and is meant as an optional addition to the previous LAMP Stack Installation instructions. Tutorial will contain less screenshots as it assumes you have this knowledge from the previous section.         
+This is optional but recommended for new systems and is meant as an optional addition to the previous LAMP Stack Installation instructions. This allows servers to send traffic safely between the server and clients without the possibility of outside parties intercepting the messages.  
 
-"Using this technology, servers can send traffic safely between the server and clients without the possibility of the messages being intercepted by outside parties". -DigitalOcean
+Tutorial will contain less screenshots as it assumes you have this knowledge from the previous section.         
 
-This information is based on Digital Ocean's tutorials: 
-* https://www.digitalocean.com/community/tutorials/how-to-create-a- self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites
+This information is based on Digital Ocean's tutorials: https://www.digitalocean.com/community/tutorials/how-to-create-a- self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites    
 
 *   Connect again to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
 
