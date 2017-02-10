@@ -254,7 +254,7 @@ _Please make sure you installed LAMP stack as noted above before starting this s
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/connect_ssh.PNG]]
 
-You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'ubuntu'. You are currently in your home directory. We will be creating a file named lamp.sh and inputting the contents of the MetaLIMS file of the same name (metalims.sh). This installation is interactive.     
+You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'ubuntu'. You are currently in your home directory. We will be creating a file named metalims.sh and inputting the contents of the MetaLIMS file of the same name (metalims.sh). This installation is interactive.     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/ubuntu_welcome.PNG]]
 
