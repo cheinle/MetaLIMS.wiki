@@ -4,6 +4,7 @@ _Note: Installation requires sudo user privileges. Requirement met by AWS users_
 * [Sign-up for AWS Lightsail](#signup-aws-lightsail) 							
 * [Choose From Pre-configured AMI](#ami)
 * [Install LAMP Stack (optional)](#install-lamp-stack-optional)
+* [Create a Self-Signed SSL Certificate for Apache (optional)](#create-self_signed-ssl-certificate-apache-optional)
 * [Install MetaLIMS](#install-metalims)
 * [Back-up Instance](#backup-instance)
 * [Restore Instance](#restore-instance)
@@ -166,6 +167,66 @@ Type in the password you just entered in the pink screen and press enter. This w
 
 *   Close window using normal Windows or Mac methods    
 
+# Create a Self-Signed SSL Certificate for Apache (optional)
+This is optional but recommended for new systems and is meant as an optional addition to the previous LAMPP Installation instructions. Tutorial will contain less screenshots as it assumes you have this knowledge from the previous section.         
+"Using this technology, servers can send traffic safely between the server and clients without the possibility of the messages being intercepted by outside parties". -DigitalOcean
+
+This information is based on Digital Ocean's tutorials: 
+* https://www.digitalocean.com/community/tutorials/how-to-create-a- self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites
+* https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04
+
+*   Connect again to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
+
+You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'Ubuntu'. You are currently in your home directory. We will be creating a file named apache_ssl_16.sh and inputting the contents of the Apache SSL file 'apache_ssl_16.sh' found on the MetaLIMS wiki. This installation is interactive.     
+
+*     Create a file named apache_ssl_16.sh
+
+
+We will be creating a file using the text editor called vi   
+_Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
+ 
+*    Type i to turn on insert-mode within the vi text editor   
+
+The words --INSERT-- will appear at the bottom of the screen so you know you are now ready and able to insert text to the page    
+
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
+
+*    Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh)   
+*    Highlight and copy entire contents of apache_ssl_16.sh wiki page    
+*    Click inside Lightsail terminal     
+*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
+*    Right click and select paste to paste contents of apache_ssl_16.sh to clipboard area  
+*    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
+*    Click inside terminal window (you should still be in insert mode)    
+*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, use up arrow to scroll to the top of the page and make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi apache_ssl_16.sh)
+*    Press Esc, then type wq and enter to save and quit   
+*    Type source apache_ssl_16.sh and press enter  
+
+*****picuture
+
+*    Program will prompt you with the following questions to fill out
+
+*****picutre
+
+*    The following process will take a few minutes
+
+*    When prompted, enter your email address
+
+*    When prompted, enter your server domain or ip address. If you have set-up using the above tutorial for lightsail, you can use the Public IP address at the bottom of the GUI window    
+
+*    When asked if you want to proceed with operation, type 'y'
+
+*    Script will finish. Please check that messsage says 'Syntax OK'
+
+*    Go to AWS console and add firewall setting for https
+
+*    Go to browser and type in domain name or ip address. In this example it was the public ip we entered
+Notice here you will get a warning. However, this is ok and expected This happens because while we are still encrypted we are not concerned with the third party validation of our host's authenticity. Click the advanced option in the browser and click that it is ok to proceed. You will come to the apache default page as expected. If for some reason your connection now times out, please double check that you have set the firewall setting in the AWS lightsail console to allow for htts (in the step above this one)
+
+
+
+
+
 
 # Install MetaLIMS    
 
@@ -202,7 +263,7 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 
 *    Click inside Lightsail terminal     
 *    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
-*    Right click and select paste to paste contents of lamp.sh to clipboard area  
+*    Right click and select paste to paste contents of metalims.sh to clipboard area  
       
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
 *    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
