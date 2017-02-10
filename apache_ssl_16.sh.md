@@ -1,7 +1,7 @@
 \#! /bin/bash/    
 
-\#Usage: source apache_ssh_certificate.sh     
-\#Creates self-signed SSL Certificate based on Digital Oceans guide     
+\#Usage: source apache_ssh_16.sh     
+\#Creates self-signed SSL Certificate based on DigitalOcean's guide     
 \#(https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites)    
 \#Assumes a version of Ubuntu 16 and sudo access    
 
