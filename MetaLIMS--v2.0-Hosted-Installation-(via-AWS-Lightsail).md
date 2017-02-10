@@ -229,12 +229,13 @@ Press 'save'
 *    Check browser    
 Go to browser and type in domain name or ip address
 _In this example it was the public ip we entered_    
-Notice here you will get a warning. However, this is ok and expected This happens because while we are still encrypted we are not concerned with the third party validation of our host's authenticity.     
+Notice here you will get a warning. However, this is ok and expected This happens because while we are still encrypted we are not concerned with the third party validation of our host's authenticity. This is how it would look in Chrome    
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_not_private.PNG]]
 
 
-Click the advanced option in the browser and click that it is ok to proceed.    
+Click the advanced option in the browser and click that it is ok to proceed. 
+_If on Firefox, click advanced button and click to add ip to list of exceptions. If IE , click option to continue to website_     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_not_private2.PNG]]
 
