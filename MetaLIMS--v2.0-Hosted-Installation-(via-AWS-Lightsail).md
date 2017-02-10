@@ -1,10 +1,10 @@
 #Table of Contents
-_Note: Installation requires sudo user privileges. Requirement met by AWS users_  
+_Note: Installation scripts requires sudo user privileges to run. This requirement is met by Amazon Lightsail default login users_  
 
 * [Sign-up for AWS Lightsail](#signup-aws-lightsail) 							
 * [Choose From Pre-configured AMI](#ami)
-* [Install LAMP Stack (optional)](#install-lamp-stack-optional)
-* [Create a Self-Signed SSL Certificate for Apache (optional)](#create-self_signed-ssl-certificate-apache-optional)
+* [Install LAMP Stack](#install-lamp-stack)
+* [Create a Self-Signed SSL Certificate for Apache (optional)](#create-self-signed-ssl-certificate-apache-optional)
 * [Install MetaLIMS](#install-metalims)
 * [Back-up Instance](#backup-instance)
 * [Restore Instance](#restore-instance)
@@ -32,25 +32,20 @@ You should now be logged in and on the Amazon Lightsail homepage
 
 # Choose From Pre-configured AMI
 
-Amazon Lightsail comes with many preconfigured AMI's to choose from to help you quickly get set-up and running. We will only explore two different AMI's. LAMP Stack (5.6.27) and Ubuntu 16.04 LTS (Choose one of these two options). 
+Amazon Lightsail comes with many preconfigured AMI's to choose from to help you quickly get set-up and running. We will only explore Ubuntu 16.04 LTS. 
 
-* Option 1) LAMP Stack (5.6.27) - pre-configured APPS + OS using Bitnami's LAMP stack configuration on Ubuntu 14.0    
-
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/awi_lamp.PNG]]    
-
-
-* Option 2 ) Ubuntu 16.04 LTS - pre-configured OS using Ubuntu 16.04 LTS. Uses traditional Ubuntu filesystem. (You will need to install LAMP stack. Recommended to use MetaLIMS's lamp.sh script provided)     
+* Ubuntu 16.04 LTS - pre-configured OS using Ubuntu 16.04 LTS. Uses traditional Ubuntu filesystem. (You will need to install LAMP stack and recommended to use MetaLIMS's lamp.sh script. Instructions in next step [Install LAMP Stack](#install-lamp-stack))     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/awi_ubuntu1604LTS.PNG]]
 
-* Next: Choose your instance plan
-For demon purposes we recommend selecting the cheapest plan at $5/month which will give you a month free (or 750 hours, whichever comes first)    
+* Next: Choose your instance plan     
+For demo purposes we recommend selecting the cheapest plan at $5/month which will give you a month free (or 750 hours, whichever comes first)    
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/choose_create.PNG]]
 
 * Name your instance
 Suggestion: Use default name.   
-Currently Lightsail is only avaible in US regions. However, we did not see any performance issuses using in Singapore. 
+Currently Lightsail is only available in US regions. However, we did not see any performance issuses using in Singapore. 
 
 * Click Create   
 
@@ -67,8 +62,8 @@ Ex: http://52.87.214.117/MetaLIMS/login.php
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/instance_info.PNG]]
 
-# Install Lamp Stack (optional)
-If you selected to use the Ubuntu 16.04 LTS AMI, you must now install build a complete LAMP stack. Suggested install instructions below   
+# Install Lamp Stack
+To use MetaLIMS on the Ubuntu 16.04 LTS AMI, you must now install build a complete LAMP stack. Suggested install instructions below   
 
 *   Connect to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
 
@@ -168,16 +163,16 @@ Type in the password you just entered in the pink screen and press enter. This w
 *   Close window using normal Windows or Mac methods    
 
 # Create a Self-Signed SSL Certificate for Apache (optional)
-This is optional but recommended for new systems and is meant as an optional addition to the previous LAMPP Installation instructions. Tutorial will contain less screenshots as it assumes you have this knowledge from the previous section.         
+This is optional but recommended for new systems and is meant as an optional addition to the previous LAMP Stack Installation instructions. Tutorial will contain less screenshots as it assumes you have this knowledge from the previous section.         
+
 "Using this technology, servers can send traffic safely between the server and clients without the possibility of the messages being intercepted by outside parties". -DigitalOcean
 
 This information is based on Digital Ocean's tutorials: 
 * https://www.digitalocean.com/community/tutorials/how-to-create-a- self-signed-ssl-certificate-for-apache-in-ubuntu-16-04#prerequisites
-* https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-apache-for-ubuntu-14-04
 
 *   Connect again to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
 
-You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'Ubuntu'. You are currently in your home directory. We will be creating a file named apache_ssl_16.sh and inputting the contents of the Apache SSL file 'apache_ssl_16.sh' found on the MetaLIMS wiki. This installation is interactive.     
+You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user named 'ubuntu'. You are currently in your home directory. We will be creating a file named apache_ssl_16.sh and inputting the contents of the Apache SSL file 'apache_ssl_16.sh' found on the MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh). This installation is interactive.     
 
 *     Create a file named apache_ssl_16.sh
 
@@ -198,45 +193,71 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 *    Right click and select paste to paste contents of apache_ssl_16.sh to clipboard area  
 *    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
 *    Click inside terminal window (you should still be in insert mode)    
-*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, use up arrow to scroll to the top of the page and make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi apache_ssl_16.sh)
+*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. Check file to ensure that entire contents were pasted in. Make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi apache_ssl_16.sh)
 *    Press Esc, then type wq and enter to save and quit   
 *    Type source apache_ssl_16.sh and press enter  
 
-*****picuture
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/source_apache_ssl_16.PNG]]
 
 *    Program will prompt you with the following questions to fill out
 
-*****picutre
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_dn_fields.PNG]]
 
-*    The following process will take a few minutes
+*    The following process will take a few minutes...
 
-*    When prompted, enter your email address
+*    When prompted, enter your email address    
 
-*    When prompted, enter your server domain or ip address. If you have set-up using the above tutorial for lightsail, you can use the Public IP address at the bottom of the GUI window    
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_email_address.PNG]]
 
-*    When asked if you want to proceed with operation, type 'y'
+*    When prompted, enter your server domain or ip address. If you have set-up using the above tutorial for Lightsail, you can use the Public IP address at the bottom of the GUI window    
 
-*    Script will finish. Please check that messsage says 'Syntax OK'
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_ip_address.PNG]]
 
-*    Go to AWS console and add firewall setting for https
+*    When asked if you want to proceed with operation, type 'y'    
 
-*    Go to browser and type in domain name or ip address. In this example it was the public ip we entered
-Notice here you will get a warning. However, this is ok and expected This happens because while we are still encrypted we are not concerned with the third party validation of our host's authenticity. Click the advanced option in the browser and click that it is ok to proceed. You will come to the apache default page as expected. If for some reason your connection now times out, please double check that you have set the firewall setting in the AWS lightsail console to allow for htts (in the step above this one)
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_disrupt_question.PNG]]
+
+*    Script will finish. Please check that message says 'Syntax OK'   
+
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_last_output.PNG]]
+
+*    Go to AWS console and add firewall setting for https  
+Click on 'Networking' tab   
+Select '+ Add another' under the Firewall settings    
+Select 'HTTPS' for applications    
+Press 'save'    
+
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_aws_firewall_setting_https.PNG]]
+
+*    Check browser    
+Go to browser and type in domain name or ip address
+_In this example it was the public ip we entered_    
+Notice here you will get a warning. However, this is ok and expected This happens because while we are still encrypted we are not concerned with the third party validation of our host's authenticity.     
+
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_not_private.PNG]]
 
 
+Click the advanced option in the browser and click that it is ok to proceed.    
+
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_not_private2.PNG]]
+
+You will come to the Apache default page as expected. If for some reason your connection now times out, please double check that you have set the firewall setting in the AWS lightsail console to allow for https (in the step above this one)    
+
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_apache_default_page.PNG]]    
 
 
+Success! You have now protected your traffic :+1: 
 
 
 # Install MetaLIMS    
 
-_If you selected to use the Ubuntu 16.04 LTS AMI please make sure you installed LAMP stack as noted above_
+_Please make sure you installed LAMP stack as noted above before starting this step_
 
 *   Connect to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/connect_ssh.PNG]]
 
-You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'Ubuntu'. You are currently in your home directory. We will be creating a file named lamp.sh and inputting the contents of the MetaLIMS file of the same name (metalims.sh). This installation is interactive.     
+You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'ubuntu'. You are currently in your home directory. We will be creating a file named lamp.sh and inputting the contents of the MetaLIMS file of the same name (metalims.sh). This installation is interactive.     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/ubuntu_welcome.PNG]]
 
@@ -281,18 +302,10 @@ Installation will now proceed. When asked 'Do you want to continue? [Y/n]' type 
 
 *    Type Y for all subsequent questions which ask [Y/n]
 
-*    When asked 'What platform are you using? [bitnami, ubuntu16,other]' type in one of the 3 options and press enter
-    
- **bitnami** - choose if you are using the amazon image LAMP Stack 5.6.27  (script will assume unique bitnami file structure)    
- **ubuntu16** - choose if you are using amazon image Ubuntu 16.04 LTS    
-  **other** - choose if you are using another version of Ubuntu _(you will need to supply path to webroot and path to php.ini . Please consult your web host documentation for details. Note you will also need to be logged on with a user who has sudo privileges.)_    
-
-*    If asked for mysql root password    
-
- **bitnami** - This is N/A. Script will pull mysql root password automatically              
- **ubuntu16** - If you used the AWS Ubuntu 16.04 LTS AMI, please supply the root password you created in the previous section (assues you used lamp.sh to set up LAMP stack)         
- **other** - User will need to supply previously set-up mysql root password    
-
+*    When asked 'What platform are you using? [bitnami, ubuntu16,other]' type in 'ubuntu16' and press enter
+     
+*    If asked for mysql root password please supply the root password you created in the previous section while setting up your LAMP stack            
+ 
 _(Note : no characters will display when you type (will be invisible))_  
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/mysql_root_password_metalims.PNG]]
@@ -303,7 +316,7 @@ N - will install the an empty MetaLIMS
 
 *    When asked to Please enter a new metalims mysql db password    
 
-Select any new password and press enter. This will be your new password for your mysql metalims_test user . _(Note : no characters will display when you type (will be invisible))_   
+Select any new password and press enter. This will be your new password for your mysql metalims_test user . _(Note : no characters will display when you type (will be invisible))_   This password is only for your metalims_test_user and is different from the mysql password you created before which was for your root user. It is strongly suggested that you do not use the same password for both.    
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/new_metalims_password.PNG]]
 
@@ -360,8 +373,7 @@ Go to https://amazonlightsail.com/ and login
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/restore_from_snapshots.PNG]]   
 
 # Miscellaneous Information
-Note: Limitations of using AWS Lightsail - Limitation of 200 emails/day    
-Bitnami AWS FAQ :  bitnami documenation for aws (https://docs.bitnami.com/aws/faq/)    
+Note: Limitations of using AWS Lightsail - Limitation of 200 emails/day       
 AWS Lightsail Documentation: aws documenation (https://lightsail.aws.amazon.com/ls/docs/all)    
 
 
