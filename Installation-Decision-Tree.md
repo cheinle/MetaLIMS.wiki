@@ -8,4 +8,4 @@
 
 <img src="https://docs.google.com/drawings/d/176XnULctk8cexyHv56Ab18k-bo8N_ACGxjQB0Z1fARk/pub?w=960&amp;h=720">
 
-_Note: If full installation users are using Ubuntu 16, users should be able to use instructions from [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) starting at 'Install Lamp Stack (Optional)' to automate lamp installation and MetaLIMS deployment. User must have sudo rights for install._
+_Note: If full installation users are using Ubuntu 16, users can consider using our deployment bash scripts. Please reference use instructions from [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) starting at 'Install Lamp Stack' to automate lamp installation and 'Install MetaLIMS' to automate MetaLIMS deployment. User must have sudo rights for install._
