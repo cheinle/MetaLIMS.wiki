@@ -16,36 +16,22 @@ Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43 (no STRICT_TRANS_TABLES mode), 
 
 **Instructions Assume the Following:**
 
-*  LAMPP stack is already installed and set-up ** 
+*  LAMPP stack is already installed and set-up 
 *  Mail feature is set up in php configurations (used for password reset, project name approval requests, and user registration)
 
 * Php includes mysqli module and MYSQL does not use STRICT_TRANS_TABLES mode
 
 * User is responsible for appropriate mysql back-ups and db security
 
- _\*\*for tutorial on installing LAMPP stacks for your specific OS, search for ‘install LAMP stack on [my os]’ in your web browser. Digital Ocean often has good step by step instructions_
 
-    *[Ubuntu 16.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04)    
-
-    *[Ubuntu 14.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-lamp-on-ubuntu-14-04-quickstart)
-
-    *[Centos 6 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-6)
+**Please note that users who wish to install on a Ubuntu 16 system can make use of our deployment scripts. Please use the 'Install LAMP Stack' instructions in the [MetaLIMS Hosted Installation Instructions](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and subsequently the 'Install MetaLIMS' instructions to deploy MetaLIMS    
+_Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' step for added security_
+** 
 
 
 # Download Files From Github  
 Grab zip file of the MetaLIMS repository from Github  
 Open your web browser and go to https://github.com/cheinle/MetaLIMS  
-
-Click on the green ‘Clone or download’ button on the right hand side of the page and choose to ‘Download Zip’. You should now have a file called - ‘MetaLIMS-master.zip’. Move this file to an easily accessible place. For our example we will place on our desktop
-
-Move zip file to remote server (if needed) and unzip file
-Open your terminal and go to the directory in which you stored your ‘MetaLIMS-master.zip’ (xterminal on mac or can download and use putty’s psftp @ http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html on windows
-> cd /Username/desktop/
-
-_\*can use lcd if on psftp (lcd for local change directory)_
-
-Login using sftp to your remote server 
-> sftp username@remote_hostname_or_IP
 
 Change directories on your remote server to your document root directory 
 > cd  /path/to/my/document_root
@@ -55,17 +41,16 @@ This is the directory where your website files are stored. This can be different
 
 If you are using a hosted service, please check their documentation for which folder is your hosted folder. For our example our document root will be the folder ‘/var/www/html’
 
-Use the put command to move the ‘MetaLIMS-master.zip’ file from your local computer  to the document root directory of your remote server
->  put MetaLIMS-master.zip
+Install Git   
+>sudo apt-get install git    
 
-Unzip ‘MetaLIMS-master.zip’ and rename file to ‘MetaLIMS’
-> unzip MetaLIMS-master.zip    
-> mv MetaLIMS-master MetaLIMS
+Download MetaLIMS from Github    
+>sudo git clone https://github.com/cheinle/MetaLIMS.git    
 
 ### Set paths for MetaLIMS by telling it where you put your metalims folder (Optional)
 If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it
 
-> cd metalims
+> cd MetaLIMS
 > vi login.php
 
 _If using vi editor, type 'i' to begin editing document. Change variable $path_in_webroot , save and exit using [esc] : wq [enter]_
@@ -79,7 +64,7 @@ _If using vi editor, type 'i' to begin editing document. Change variable $logout
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/admin/path.PNG]]
 
 ### Separate ‘Important Accessories.zip’ from files and remove from webroot
-Open metalims directory (if not already inside)
+Open MetaLIMS directory (if not already inside)
 
 Move ‘Important Accessories.zip’ out of webroot
 
@@ -89,7 +74,7 @@ Zip file contains four files:
 * metalims_demo.sql
 * example_connection.php
 
-> sudo mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
+> sudo mv Important Accessories.zip ../../     Or    Ex: >sudo mv Important Accessories.zip /var/www/
 
 Unzip 
 > sudo unzip ../../Important Accessories.zip
