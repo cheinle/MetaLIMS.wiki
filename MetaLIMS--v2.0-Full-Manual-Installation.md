@@ -1,18 +1,16 @@
 #Table of Contents
 _Note: Installation requires sudo user privileges_   
 
-* [Install Apache MySQL and PHP](#install-apache-mysql-and-php) 							
+* [Prerequisites](#prerequisite) 							
 * [Download Files From Github](#download-files-from-github)
 * [Security - Where To Store Passwords](#security---where-to-store-database-connection--permissions-)
 * [Disclaimer](#disclaimer)
 
-# Install Apache MySQL and PHP
-MetaLIMS tested using XAMPP on Windows 7 & 8 and LAMPP stack on CentOS release 6.6 (Final)
+# Prerequisites     
+MetaLIMS tested using XAMPP on Windows 7 & 8 and LAMPP stack on CentOS release 6.6 (Final)    
 
 Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20 (no STRICT_TRANS_TABLES mode), PHP 5.5.15 (with mysqli module), phpmyadmin 4.2.7.1  
 Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43 (no STRICT_TRANS_TABLES mode), PHP 5.5.25 (with mysqli module), phpmyadmin 4.4.9  
-
-
 
 **Instructions Assume the Following:**
 
@@ -23,6 +21,9 @@ Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43 (no STRICT_TRANS_TABLES mode), 
 
 * User is responsible for appropriate mysql back-ups and db security
 
+* User has advanced beginner to intermediate cli knowledge - _(beginners are recommended to use the Hosted Installation option)_
+
+
 
 **Please note that users who wish to install on a Ubuntu 16 system can make use of our deployment scripts. Please use the 'Install LAMP Stack' instructions in the [MetaLIMS Hosted Installation Instructions](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and subsequently the 'Install MetaLIMS' instructions to deploy MetaLIMS    
 _Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' step for added security_
@@ -30,28 +31,32 @@ _Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' ste
 
 
 # Download Files From Github  
-Grab zip file of the MetaLIMS repository from Github  
-Open your web browser and go to https://github.com/cheinle/MetaLIMS  
+Log into your terminal (remember to login as a user with sudo privileges)   
 
-Change directories on your remote server to your document root directory 
-> cd  /path/to/my/document_root
-
-This is the directory where your website files are stored. This can be different for different servers. If you are using CENTOS and are uncertain of your document root you can use the following command to find it:
-> grep -i 'DocumentRoot' /etc/httpd/conf/httpd.conf
+Change directories in your terminal to your document root directory   
+This is the directory where your web application files are served from. This can be different for different servers.    
 
 If you are using a hosted service, please check their documentation for which folder is your hosted folder. For our example our document root will be the folder ‘/var/www/html’
 
+>cd /var/www/html    
+
+
 Install Git   
->sudo apt-get install git    
+
+If using Ubuntu:    
+>sudo apt-get install git   
+
+If using Centos:   
+>sudo yum install git    
 
 Download MetaLIMS from Github    
 >sudo git clone https://github.com/cheinle/MetaLIMS.git    
 
-### Set paths for MetaLIMS by telling it where you put your metalims folder (Optional)
-If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it
+### Set paths for MetaLIMS by telling it where you put your MetaLIMS folder (Optional)
+If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it. If you are placing the MetaLIMS folder in the top level of the document root directory, then skip to next step.    
 
-> cd MetaLIMS
-> vi login.php
+> cd MetaLIMS    
+> vi login.php    
 
 _If using vi editor, type 'i' to begin editing document. Change variable $path_in_webroot , save and exit using [esc] : wq [enter]_
 
@@ -65,6 +70,7 @@ _If using vi editor, type 'i' to begin editing document. Change variable $logout
 
 ### Separate ‘Important Accessories.zip’ from files and remove from webroot
 Open MetaLIMS directory (if not already inside)
+> cd MetaLIMS   
 
 Move ‘Important Accessories.zip’ out of webroot
 
@@ -74,7 +80,7 @@ Zip file contains four files:
 * metalims_demo.sql
 * example_connection.php
 
-> sudo mv Important Accessories.zip ../../     Or    Ex: >sudo mv Important Accessories.zip /var/www/
+>sudo mv Important Accessories.zip /var/www/
 
 Unzip 
 > sudo unzip ../../Important Accessories.zip
@@ -82,15 +88,14 @@ Unzip
 # Security - Where To Store Database Connection & Permissions \*
 ### Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.php)
 If you are in your document root folder, change directories to one directory level outside of the document root directory
-> cd ../    
-Ex: cd /var/www/
+> cd /var/www/
 
 Then make a directory called metalims_config
 > sudo mkdir metalims_config 
 
 Make a file called connection.php and copy the contents of ‘example_connection.php’ (stored in the Important Accessories.zip file just unzipped) to it (we will edit this later). Do this by copying the 'example_connection.php' file from the Important Accessories directory into your metalims_config folder
 
-> cd /var/www/Important Accessories/
+> cd /var/www/Important Accessories/    
 > sudo cp example_connection.php /var/www/metalims_config/connection.php
 
 Change back to metalims_config folder
@@ -107,13 +112,14 @@ So full path is /var/www/metalims_config/connection.php
 
 Change back to metalims folder and edit ‘database_connection.php’
 
-Ex: > cd /var/www/html/metalims/    
+Ex: > cd /var/www/html/MetaLIMS/    
 
-Replace ‘include('/my/connection/path/example_connection.php');’ to the path where your new connection.php is stored and save    
-Ex: include('/var/www/metalims_config/connection.php');    
+Open connection.php in your favorite editor and replace ‘<?php include('/my/connection/path/example_connection.php'); ?>’ to include the path where your new connection.php is stored and save    
+Ex: <?php include('/var/www/metalims_config/connection.php'); ?>    
 
-### Change owner of files for MetaLIMS writable files to apache's php user ('www-data' for Ubuntu and 'apache' for Centos)
+### Change owner of files for MetaLIMS writable files to apache's php user ('www-data' for Ubuntu. Change to 'apache' for Centos)
 
+Replace [path to webroot] with the path to your webroot dirctory. For our example, it is still '/var/www/html'
 > sudo chown -R www-data:www-data [path to webroot]/MetaLIMS/sequencing/sequencing_form.xlsx    
 > sudo chown -R www-data:www-data [path to webroot]/query_samples/metalims_export.txt    
 > sudo chown -R www-data:www-data [path to webroot]/query_samples/metalims_user_created_export.txt    
@@ -137,9 +143,11 @@ Run source command to import MetaLIMS
 Exit MySQL
 > exit
 
-Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
+Open connection.php with your favorite text editor and replace the content with the following:    
 
-$dbc=@mysqli_connect('localhost','metalims_test','[password]','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());mysqli_query($dbc, "SET SESSION sql_mode = ''");
+<?php $dbc=@mysqli_connect('localhost','metalims_test','[password]','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());mysqli_query($dbc, "SET SESSION sql_mode = ''"); ?>   
+
+Be sure to replace [password] with your new password which you placed in your .sql file    
 
 Go to http://[myipaddress]/[path from document root to metalims folder]/MetaLIMS/login.php  
 
@@ -165,9 +173,11 @@ Run source command to import MetaLIMS
 Exit MySQL    
 > exit
 
-Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
+Open connection.php with your favorite text editor and replace the content with the following:    
 
-$dbc=@mysqli_connect('localhost','metalims','[password]','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query($dbc, "SET SESSION sql_mode = ''");
+<?php $dbc=@mysqli_connect('localhost','metalims','[password]','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query($dbc, "SET SESSION sql_mode = ''"); ?>   
+
+Be sure to replace [password] with your new password which you placed in your .sql file    
 
 Go to http://[myipaddress]/[path from document root to metalims folder]/MetaLIMS/login.php  
 
