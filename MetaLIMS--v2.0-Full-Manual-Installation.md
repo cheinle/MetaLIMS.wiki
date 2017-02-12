@@ -41,20 +41,23 @@ If you are using a hosted service, please check their documentation for which fo
 >cd /var/www/html    
 
 
-Install Git   
+Install Git        
 
-If using Ubuntu:    
->sudo apt-get install git   
-
-If using Centos:   
->sudo yum install git    
-
-Download MetaLIMS from Github    
->sudo git clone https://github.com/cheinle/MetaLIMS.git    
+If using Ubuntu:      
+>sudo apt-get install git     
+  
+If using Centos:       
+>sudo yum install git      
+          
+Download MetaLIMS from Github (checkout v2.0)  
+>sudo git clone https://github.com/cheinle/MetaLIMS.git         
+>cd MetaLIMS        
+>sudo git checkout v2.0      
 
 ### Set paths for MetaLIMS by telling it where you put your MetaLIMS folder (Optional)
-If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it. If you are placing the MetaLIMS folder in the top level of the document root directory, then skip to next step.    
+If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it. If you are placing the MetaLIMS folder in the top level of the document root directory, then skip to next step on "Separate ‘Important Accessories.zip’ from files and remove from webroot".    
 
+Else, if you are not already in the MetaLIMS directory, change into it     
 > cd MetaLIMS    
 > vi login.php    
 
