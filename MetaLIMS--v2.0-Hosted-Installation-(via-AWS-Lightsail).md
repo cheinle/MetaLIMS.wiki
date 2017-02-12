@@ -312,6 +312,19 @@ _(Note : no characters will display when you type (will be invisible))_
 Y - will install MetaLIMS demo which comes pre-populated with example projects and samples.    
 N - will install the an empty MetaLIMS    
 
+
+Default login for demos:       
+**Username:**     
+admin@metalims.com   
+**Password:**        
+admin   
+
+**Username:**     
+newuser@metalims.com     
+**Password:**    
+user   
+
+
 *    When asked to Please enter a new metalims mysql db password    
 
 Select any new password and press enter. This will be your new password for your mysql metalims_test user . _(Note : no characters will display when you type (will be invisible))_   This password is only for your metalims_test_user and is different from the mysql password you created before which was for your root user. It is strongly suggested that you do not use the same password for both.    
