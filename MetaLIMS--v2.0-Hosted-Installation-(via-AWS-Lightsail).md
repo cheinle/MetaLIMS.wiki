@@ -311,19 +311,17 @@ _(Note : no characters will display when you type (will be invisible))_
 *    User will be asked, "Would you like to install MetaLIMS Demo [Y/N]"? Please answer with Y or N.   
 Y - will install MetaLIMS demo which comes pre-populated with example projects and samples.    
 N - will install the an empty MetaLIMS    
-
-
-Default login for demos:       
-**Username:**     
-admin@metalims.com   
-**Password:**        
-admin   
-
-**Username:**     
-newuser@metalims.com     
-**Password:**    
-user   
-
+               ------------------------------------------------------------         
+               **Default login for demos:**       
+               **Username:**     
+               admin@metalims.com   
+               **Password:**        
+               admin   
+               **Username:**     
+               newuser@metalims.com     
+               **Password:**    
+               user    
+               -------------------------------------------------------------       
 
 *    When asked to Please enter a new metalims mysql db password    
 
