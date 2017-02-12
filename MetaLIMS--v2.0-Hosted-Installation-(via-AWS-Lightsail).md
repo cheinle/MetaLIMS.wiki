@@ -316,7 +316,10 @@ N - will install the an empty MetaLIMS
 
 Select any new password and press enter. This will be your new password for your mysql metalims_test user . _(Note : no characters will display when you type (will be invisible))_   This password is only for your metalims_test_user and is different from the mysql password you created before which was for your root user. It is strongly suggested that you do not use the same password for both.    
 
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/new_metalims_password.PNG]]
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/new_metalims_password.PNG]]   
+
+
+_Note: You may receive warnings '[Warning] Using a ...' at the end of the script. This is expected and ok_
 
 *    View MetaLIMS
 
