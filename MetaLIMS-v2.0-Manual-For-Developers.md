@@ -65,5 +65,7 @@ There is no admin log file
 
 Blank-Sterilization sample types are currently are set to have no sampling duration regardless of what is input
 
+MetaLIMS is not completely mobile ready. We hope to have this finalized in the next formal Github release    
+
 # Disclaimer
 All MetaLIMS users are responsible for their own data security. Please take any necessary extra precautions to reduce the inherent risk involved with database exposure to the internet such as SQLi and xxs attacks. MetaLIMS utilizes prepared statements and htmlspecialchars to help protect against these attacks. However, MetaLIMS has been created for a closed internet connection and has not been rigorously tested against these types of attacks. Please backup all database information as needed.
