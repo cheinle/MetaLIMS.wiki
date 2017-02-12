@@ -47,7 +47,7 @@ Select 'Update User Login'
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/admin/admin_dropdown_options.PNG]] 
   
 Change Login Allow (Y/N) to 'Yes' for new user   
-If User role is not set to 'Admin', switch at this time to make yourself an Admin  
+If User role is not set to 'Admin', switch at this time to make yourself an Admin. Note that the any changes to this page will email all admin users and the users whose status was changed (please have users check junk/spam folders if they do not receive email)  
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/admin/update_login_info _user.PNG]]  
 
@@ -70,7 +70,7 @@ Select 'Add Users'
   
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/admin/admin_dropdown_options.PNG]]   
 
-Alternatively, users can register using 'Create an account' feature on login page. An email will be sent to admin to activate their account
+Alternatively, users can register using 'Create an account' feature on login page. An email will be sent to admin to activate their account (please check junk/spam folders if you do not receive email)
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/admin/add_user.PNG]]  
 
@@ -240,6 +240,8 @@ _**Created Fields can be edited and visibility changed (non-permanent delete) us
 * There is no admin log file
 
 * Admin is responsible for appropriate database back-up (If using suggested AWS LightSail, follow snap-shot instructions)
+
+* Please ensure users enable JavaScript alerts in their browsers
 
 _Please see [MetaLIMS v2.0 Manual For Developers](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Developers) for more information_
 
