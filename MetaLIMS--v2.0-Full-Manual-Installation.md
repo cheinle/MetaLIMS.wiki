@@ -155,7 +155,18 @@ Ex: http://localhost/MetaLIMS/login.php
 
 Login page should now display
 
-Continue onto Create Admin User portion of manual to login and view pre populated projects and samples 
+Use default logins below to login and view pre-populated demo. Reference [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) and [MetaLIMS v2.0 Manual For Basic Usage](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Basic-Usage) for more details and instructions.    
+       
+**Default login for demos:**       
+**Username:**     
+admin@metalims.com   
+**Password:**        
+admin   
+**Username:**     
+newuser@metalims.com     
+**Password:**    
+user    
+     
 
 ## Live: Import metalims_empty.sql to MYSQL
 Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)
