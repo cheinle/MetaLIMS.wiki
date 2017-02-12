@@ -157,7 +157,7 @@ Login page should now display
 
 Use default logins below to login and view pre-populated demo. Reference [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) and [MetaLIMS v2.0 Manual For Basic Usage](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Basic-Usage) for more details and instructions.    
        
-**Default login for demos:**       
+**Default logins for demo:**       
 **Username:**     
 admin@metalims.com   
 **Password:**        
