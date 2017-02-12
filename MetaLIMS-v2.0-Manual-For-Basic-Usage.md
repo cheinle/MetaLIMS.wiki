@@ -23,7 +23,7 @@ Fill Out Form and check optional checkbox if requesting to be added as an admin
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/signup2.png]]
 
-An email will be sent to admin notifying them of your request. Admin will activate your account and manually email you back once the account has been activated
+An email will be sent to admin notifying them of your request. Admin will activate your account and an email will be sent to you once the account has been activated. (Please check junk/spam folders if you do not receive email)
 
 #Request Project Name
 Select ‘Add a New Project’ under the ‘Setting Up a New Project?’ button on the home screen. Alternatively, select ‘Add   Project Name For Approval’ under the ‘Update Sample Fields’ in the main toolbar
@@ -38,7 +38,7 @@ Fill in information about project. Currently the ‘Project Abbreviated Name’ 
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/project_request_v2.PNG]]
 
-An email will be sent to the admin notifying them of your request. The admin will enter the project name information and an email will be sent to you once they have entered your new project information
+An email will be sent to the admin notifying them of your request. The admin will enter the project name information and an email will be sent to you once they have entered your new project information (please check junk folder if you do not receive one)
 
 
 # Populate Dropdown Options
@@ -86,7 +86,7 @@ Select ‘Query Sample Info’ from dropdown menu
 
 Choose if you want to search samples by Date And/Or Specific field   
 
-Choose if you would like to display the results to the screen or if you would like to download an tab-delimited text file  
+Choose if you would like to display the results to the screen or if you would like to download an tab-delimited text file  _(Note: all tab-delimited files can be opened in excel for easy viewing)_
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/query_samples_v2.PNG]]
 
@@ -186,13 +186,13 @@ Select number of samples the user wishes to pool
 
 Enter each sample name to be pooled
 
-A note with the sample names included in the pool with be put in the note section of the new sample created
+A note with the sample names included in the pool with be put in the note section of the new sample created. 
 
 The new sample created will have sample type ‘P’ for pooled and location, relative location,sampler_name, and media type will be set to (pooled)
 
 Old samples can not longer be edited and will block you from doing so
 
-_Warning: At this time, pools cannot be edited.Final pooled sample can also have pooled options changed to other options. Samplers of pooled samples have a start and end time of 01:00:00_
+_Warning: At this time, pools cannot be edited.Final pooled sample can also have pooled options changed to other options. Samplers of pooled samples have a start and end time of 01:00:00. No user created fields will be populated to give the user the freedom to aggregate this information in a way that is appropriate for their lab_
 
 ### To Query Pooled Raw Samples
 Follow same instructions as querying samples. View multiple samplers used in the dropdown residing in the ‘samplers’ column
@@ -245,6 +245,7 @@ _Sequence names generated are with the following name generation to easily parse
 
 _Ex: Project Name Abbreviation-Sample Number-Sequencing type-#of submissions_
 
+_See MetaLIMS FAQ for list of sequencing types_
 
 ### Fill out form
 
@@ -281,7 +282,7 @@ Click on button to expand sequencing information
 To confirm that sequencing results have been received by user, click link next to ‘Results Received’. A date stamp will appear in its place
 
 # Label Making
-Currently users are able to export xls sheet for use by any label making software that will use an xls sheet. MetaLIMS exports entire database of samples with the following information - sample name, start  date/time, project name, sample type, and sample number
+Currently users are able to export a tab-delimited file sheet for use by any label making software that will use an xls or tab sheets. MetaLIMS exports samples with the following information - sample name, start  date/time, project name, sample type, and sample number
 
 Select ‘Label Prep’ from main toolbar  
 
