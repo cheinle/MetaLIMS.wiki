@@ -310,18 +310,7 @@ _(Note : no characters will display when you type (will be invisible))_
    
 *    User will be asked, "Would you like to install MetaLIMS Demo [Y/N]"? Please answer with Y or N.   
 Y - will install MetaLIMS demo which comes pre-populated with example projects and samples.    
-N - will install the an empty MetaLIMS    
-               ------------------------------------------------------------         
-               **Default login for demos:**       
-               **Username:**     
-               admin@metalims.com   
-               **Password:**        
-               admin   
-               **Username:**     
-               newuser@metalims.com     
-               **Password:**    
-               user    
-               -------------------------------------------------------------       
+N - will install the an empty MetaLIMS        
 
 *    When asked to Please enter a new metalims mysql db password    
 
@@ -342,7 +331,22 @@ http://[public ip]/MetaLIMS/login.php
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/view_in_browser.PNG]]
 
 
-*    See [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) to continue set-up
+*    For Regular Set-up:  See [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) to continue set-up
+
+*    For Demo: Use default logins below to login and view pre-populated demo. Reference [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) and [MetaLIMS v2.0 Manual For Basic Usage](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Basic-Usage) for more details and instructions.     
+
+------------------------------------------------------------         
+**Default logins for demo:**       
+**Username:**     
+admin@metalims.com   
+**Password:**        
+admin   
+**Username:**     
+newuser@metalims.com     
+**Password:**    
+user    
+
+-------------------------------------------------------------   
 
 # Back-up Instance
 
