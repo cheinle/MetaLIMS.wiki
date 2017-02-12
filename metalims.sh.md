@@ -37,9 +37,11 @@ fi
 \#Change directory to web root    
 cd $webroot    
 
-\#Get MetaLIMS from github   
+\#Get MetaLIMS2.0 from github   
 sudo apt-get install git     
-sudo git clone https://github.com/cheinle/MetaLIMS.git    
+sudo git clone https://github.com/cheinle/MetaLIMS.git  
+cd MetaLIMS       
+git checkout v2.0      
 
 \#Chamge folder permissions for download files.Change file ownership to apache/php user for ubuntu    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/sequencing/sequencing_form.xlsx    
