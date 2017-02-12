@@ -22,7 +22,7 @@ MetaLIMS is capable of storing sample meta-data for sample collection and downst
 
 If you are wanting to quickly view a MetaLIMS demo, please consider [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and choose to install MetaLIMS demo when prompted.  
 
-Default login for demos:       
+Default logins for demo:       
 **Username:**     
 admin@metalims.com   
 **Password:**        
