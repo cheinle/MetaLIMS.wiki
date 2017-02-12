@@ -1,8 +1,3 @@
-# WARNING: 
-### MetaLIMS is currently under major re-construction. Suggestion by developers is to not pull current version at this time. A formal release will be created when changes have been finalized. Thank you for your understanding. Please email myself if you have any questions (cheinle@ntu.edu.sg) Apologies for any inconvenience. CHEINLE - Oct 15, 2016 
-
-
-
 # Welcome to the MetaLIMS wiki!
 
 # MetaLIMS, A Simple Open-Source Laboratory Information Management System for Small Metagenomic Labs
@@ -25,7 +20,19 @@ MetaLIMS is capable of storing sample meta-data for sample collection and downst
 1) To start, please use the following documentation to decide which installation manual to use [Installation Decision Tree](https://github.com/cheinle/MetaLIMS/wiki/installation-decision-tree)  
 <img src="https://docs.google.com/drawings/d/176XnULctk8cexyHv56Ab18k-bo8N_ACGxjQB0Z1fARk/pub?w=480&amp;h=360">   
 
-If you are wanting to quickly view a MetaLIMS demo, please consider [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and choose to install MetaLIMS demo when prompted.    
+If you are wanting to quickly view a MetaLIMS demo, please consider [MetaLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and choose to install MetaLIMS demo when prompted.  
+
+Default login for demos:       
+**Username:**     
+admin@metalims.com   
+**Password:**        
+admin   
+
+**Username:**     
+newuser@metalims.com     
+**Password:**    
+user   
+
 
 2) Follow the [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) to start setting up the LIMS.  
 <img src="https://docs.google.com/drawings/d/1WwasRf3Yfj3APM7EBW5_voRznVcte9m7gJxjC0cHMGU/pub?w=480&amp;h=360">
