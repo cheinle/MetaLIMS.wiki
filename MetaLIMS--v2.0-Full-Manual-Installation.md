@@ -14,7 +14,8 @@ Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43 (no STRICT_TRANS_TABLES mode), 
 
 **Instructions Assume the Following:**
 
-*  LAMPP stack is already installed and set-up 
+*  LAMPP stack is already installed and set-up     
+ 
 *  Mail feature is set up in php configurations (used for password reset, project name approval requests, and user registration)
 
 * Php includes mysqli module and MYSQL does not use STRICT_TRANS_TABLES mode
@@ -23,11 +24,21 @@ Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43 (no STRICT_TRANS_TABLES mode), 
 
 * User has advanced beginner to intermediate cli knowledge - _(beginners are recommended to use the Hosted Installation option)_
 
+    
 
 
-**Please note that users who wish to install on a Ubuntu 16 system can make use of our deployment scripts. Please use the 'Install LAMP Stack' instructions in the [MetaLIMS Hosted Installation Instructions](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) and subsequently the 'Install MetaLIMS' instructions to deploy MetaLIMS    
-_Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' step for added security_
-** 
+**************************************
+**Option to use installation scripts:**     
+
+Please note that users who wish to install on a Ubuntu 16 or Ubuntu 14 system can make use of our deployment scripts. 
+Please see the following instructions for usage :     
+* [Install Lamp Stack](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)#install-lamp-stack)        
+* [Install MetaLIMS](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)#install-metalims)  
+
+Both scripts assume installation of PHP5 (Ubuntu14) and PHP7 (Ubuntu 16) and the most current version of sendmail.   
+         
+_Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' step for added security (only available for Ubuntu 16 at this time)_
+*********************************************
 
 
 # Download Files From Github  
