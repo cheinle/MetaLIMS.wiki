@@ -22,8 +22,6 @@ _Note: Installation scripts requires sudo user privileges to run. This requireme
 
 Both scripts assume installation of PHP5 (Ubuntu14) and PHP7 (Ubuntu 16) and the most current version of sendmail.
 
-Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' step for added security (only available for Ubuntu 16 at this time)     
-
 ------------------------------------------------------------------------------------------
 
 # Sign-up for AWS Lightsail 
