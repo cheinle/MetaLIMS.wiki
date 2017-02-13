@@ -18,16 +18,14 @@
 `read -p "What platform are you using? [ubuntu14,ubuntu16,other] : " platform`
 
 `#Update the repositories`    
-
-`sudo apt-get update`    
-
 `#Apache, Php, MySQL and required packages installation`    
 `#Install apache2`    
 `#Install mysql and run secure installation`    
 `#Install PHP`     
 `#Restart all the installed services to verify that everything is installed properly`   
   
-`if [ "$platform" = "ubuntu14" ]; then`    
+`if [ "$platform" = "ubuntu14" ]; then`  
+`sudo apt-get update`      
 `sudo apt-get -y install apache2`   
 `sudo apt-get install mysql-server`    
 `sudo mysql_secure_installation`       
@@ -35,6 +33,7 @@
 `sudo service apache2 restart`    
 `sudo service mysql restart`     
 `elif [ "$platform" = "ubuntu16" ]; then`   
+`sudo apt-get update`    
 `sudo apt-get -y install apache2`   
 `sudo apt-get install mysql-server`    
 `sudo mysql_secure_installation`         
