@@ -108,7 +108,9 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
     
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/copy_from_lamp.PNG]]     
 
-Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal. _If you are using a regular terminal window, skip steps 2-4_    
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.  
+     
+_(Notice: If you are using a regular terminal window, skip steps 2-4)_    
 
 1. Click inside Lightsail terminal*   
 2. Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window (i.e. clipboard). 
@@ -198,6 +200,7 @@ _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)
 The words --INSERT-- will appear at the bottom of the screen so you know you are now ready and able to insert text to the page    
 
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.      
+                       
 _Notice: If you are using a regular terminal window, skip steps 4-7_     
 
 1. Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh)   
@@ -289,7 +292,8 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/vi_insert.PNG]]  
 
-Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.     
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.   
+                          
 _Notice: If you are using a regular terminal window, skip steps 4-6_       
 
 1. Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/metalims.sh)   
