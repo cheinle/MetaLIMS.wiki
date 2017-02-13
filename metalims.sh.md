@@ -2,7 +2,7 @@
 
 \#Usage: source metalims.sh    
 \#Installs MetaLIMS from github repository. Installs sendmail    
-\#Assumes a version of Ubuntu    
+\#Assumes a version of Ubuntu. Platform options ubuntu14 and ubunt16 assume you have php5 and php7 respectively           
 
 \#Install sendmail    
 sudo apt-get install sendmail    
