@@ -11,6 +11,21 @@ _Note: Installation scripts requires sudo user privileges to run. This requireme
 * [Miscellaneous Information](#misc-info)
 * [Disclaimer](#disclaimer)
 
+
+
+
+-------------------------------------------------------------------------------------------
+**IMPORTANT:** Please note that users who wish to install on a Ubuntu 16 or Ubuntu 14 system can also make use of our deployment scripts shown here, regardless of using AWS Lightsail or not. To use on your desired system, please jump to the following instructions for usage :     
+
+* [Install LAMP Stack](#install-lamp-stack)        
+* [Install MetaLIMS](#install-metalims)    
+
+Both scripts assume installation of PHP5 (Ubuntu14) and PHP7 (Ubuntu 16) and the most current version of sendmail.
+
+Note: Consider 'Create a Self-Signed SSL Certificate for Apache (optional)' step for added security (only available for Ubuntu 16 at this time)     
+
+------------------------------------------------------------------------------------------
+
 # Sign-up for AWS Lightsail 
 
 * Go to https://amazonlightsail.com/   
@@ -85,25 +100,26 @@ _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)
 
 The words --INSERT-- will appear at the bottom of the screen so you know you are now ready and able to insert text to the page    
 
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/vi_insert.PNG]]  
-
-Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/vi_insert.PNG]]       
 
 *    Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/lamp.sh)   
 
 *    Highlight and copy entire contents of lamp.sh wiki page      
     
-[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/copy_from_lamp.PNG]]
+[[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/copy_from_lamp.PNG]]     
 
-*    Click inside Lightsail terminal     
-*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window (i.e. clipboard)    
-*    Right click and select paste to paste contents of lamp.sh to clipboard area  
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal. _If you are using a regular terminal window, skip steps 2-4_    
+
+1. Click inside Lightsail terminal*   
+2. Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window (i.e. clipboard). 
+3. Right click (and select paste if it is an option) to paste contents of lamp.sh to clipboard area  
       
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
-*    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
-*    Click inside terminal window (you should still be in insert mode)    
-*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  (_If paste was not successful, press esc, then q! to quit. Start over at vi lamp.sh_)    
-*    Press Esc, then type wq and enter to save and quit   
+
+4.  Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
+5.  Click inside terminal window (you should still be in insert mode)    
+6.  Right-click on mouse to paste contents into file (select 'paste' option if it appears). Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  (_If paste was not successful, press esc, then q! to quit. Start over at vi lamp.sh_)    
+7.  Press Esc, then type wq and enter to save and quit   
     
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/save_quit.PNG]]
 *    Type source lamp.sh and press enter    
@@ -181,18 +197,19 @@ _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)
 
 The words --INSERT-- will appear at the bottom of the screen so you know you are now ready and able to insert text to the page    
 
-Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.      
+_Notice: If you are using a regular terminal window, skip steps 4-7_     
 
-*    Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh)   
-*    Highlight and copy entire contents of apache_ssl_16.sh wiki page    
-*    Click inside Lightsail terminal     
-*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
-*    Right click and select paste to paste contents of apache_ssl_16.sh to clipboard area  
-*    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
-*    Click inside terminal window (you should still be in insert mode)    
-*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. Check file to ensure that entire contents were pasted in. Make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi apache_ssl_16.sh)
-*    Press Esc, then type wq and enter to save and quit   
-*    Type source apache_ssl_16.sh and press enter  
+1. Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh)   
+2. Highlight and copy entire contents of apache_ssl_16.sh wiki page    
+3. Click inside Lightsail terminal     
+4. Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
+5. Right click and select paste to paste contents of apache_ssl_16.sh to clipboard area  
+6. Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
+7. Click inside terminal window (you should still be in insert mode)    
+8. Right-click on mouse to paste contents into file (selecting 'paste' option if it appears. Use arrow keys on keyboard to scroll to top. Check file to ensure that entire contents were pasted in. Make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi apache_ssl_16.sh)
+9. Press Esc, then type wq and enter to save and quit   
+10. Type source apache_ssl_16.sh and press enter  
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/source_apache_ssl_16.PNG]]
 
@@ -272,23 +289,25 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/vi_insert.PNG]]  
 
-Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.     
+_Notice: If you are using a regular terminal window, skip steps 4-6_       
 
-*    Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/metalims.sh)   
+1. Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/metalims.sh)   
 
-*    Highlight and copy entire contents of metalims.sh wiki page    
+2. Highlight and copy entire contents of metalims.sh wiki page    
     
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/copy_from_metalims.PNG]]
 
-*    Click inside Lightsail terminal     
-*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
-*    Right click and select paste to paste contents of metalims.sh to clipboard area  
+3. Click inside Lightsail terminal     
+4. Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
+5. Right click and select paste to paste contents of metalims.sh to clipboard area  
       
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
-*    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
-*    Click inside terminal window (you should still be in insert mode)    
-*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, use up arrow to scroll to the top of the page and make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi metalims.sh)
-*    Press Esc, then type wq and enter to save and quit   
+
+6. Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
+7. Click inside terminal window (you should still be in insert mode)    
+8. Right-click on mouse to paste contents into file (selecting 'paste' button if it appears). Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, use up arrow to scroll to the top of the page and make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi metalims.sh)
+9. Press Esc, then type wq and enter to save and quit   
     
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/save_quit_metalims.PNG]]
 
