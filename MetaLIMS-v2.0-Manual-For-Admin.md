@@ -241,9 +241,9 @@ _**Created Fields can be edited and visibility changed (non-permanent delete) us
 
 * Admin is responsible for appropriate database back-up (If using suggested AWS LightSail, follow snap-shot instructions)
 
-* Please ensure users enable JavaScript alerts in their browsers
+* Please ensure users enable JavaScript alerts in their browsers       
 
-* Please note that MetaLIMS is not currently mobile ready and may respond peculiarly in smaller screen sizes
+* Please note that MetaLIMS is not currently mobile ready and may respond peculiarly in smaller screen sizes        
 
 _Please see [MetaLIMS v2.0 Manual For Developers](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Developers) for more information_
 
