@@ -201,7 +201,7 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.      
                        
-_Notice: If you are using a regular terminal window, skip steps 4-7_     
+_(Notice: If you are using a regular terminal window, skip steps 4-7)_     
 
 1. Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/apache_ssl_16.sh)   
 2. Highlight and copy entire contents of apache_ssl_16.sh wiki page    
@@ -294,7 +294,7 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.   
                           
-_Notice: If you are using a regular terminal window, skip steps 4-6_       
+_(Notice: If you are using a regular terminal window, skip steps 4-6)_       
 
 1. Go to MetaLIMS wiki (https://github.com/cheinle/MetaLIMS/wiki/metalims.sh)   
 
