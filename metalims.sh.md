@@ -15,7 +15,8 @@ sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" | sudo tee -a /e
 outside_webroot="/var/www"     
 webroot="/var/www/html"       
 \#Restart all the installed services to verify that everything is installed properly    
-sudo /opt/bitnami/ctlscript.sh restart    
+sudo service apache2 restart       
+sudo service mysql restart       
 elif [ "$platform" = "ubuntu16" ]; then    
 sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" | sudo tee -a /etc/php/7.0/apache2/php.ini > /dev/null    
 outside_webroot="/var/www"    
