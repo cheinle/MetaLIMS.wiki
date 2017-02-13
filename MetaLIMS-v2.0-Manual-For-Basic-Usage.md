@@ -317,4 +317,6 @@ FAQ will come with a few basic questions but will need to be updated to suit the
 
 * Read submission recording - Read submission function is only for keeping a record of reads submitted public database, it does not actually create the formal submission of the reads to that database
 
-* No Sequencing submission update - Currently there is no form to update past sequencing submission info
+* No Sequencing submission update - Currently there is no form to update past sequencing submission info        
+
+* Please note that MetaLIMS is not currently mobile ready and may respond peculiarly in smaller screen sizes
