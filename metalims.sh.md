@@ -7,12 +7,12 @@
 \#Install sendmail    
 sudo apt-get install sendmail    
 sudo apt-get install mailutils    
-read -p "What platform are you using? [bitnami,ubuntu16,other] : " platform    
+read -p "What platform are you using? [ubuntu14,ubuntu16,other] : " platform        
 
-if [ "$platform" = "bitnami" ]; then    
-sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" >> /home/bitnami/stack/php/etc/php.ini    
-outside_webroot="/home/bitnami"    
-webroot="/home/bitnami/htdocs"    
+if [ "$platform" = "ubuntu14" ]; then    
+sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" | sudo tee -a /etc/php5.0/apache2/php.ini > /dev null      
+outside_webroot="/var/www"     
+webroot="/var/www/html"       
 \#Restart all the installed services to verify that everything is installed properly    
 sudo /opt/bitnami/ctlscript.sh restart    
 elif [ "$platform" = "ubuntu16" ]; then    
@@ -29,7 +29,7 @@ read -p "What is the path to your webroot? [ex:/var/www/html] : " webroot
 read -p "What is the path to one directory outside webroot? [ex:/var/html] : " outside_webroot   
 \#Restart all the installed services to verify that everything is installed properly    
 sudo apache2ctl restart   
-sudo service mysqld restart    
+sudo systemctl restart mysql        
 fi    
 
    
