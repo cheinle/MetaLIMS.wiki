@@ -91,7 +91,7 @@ Choose if you would like to display the results to the screen or if you would li
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/query_samples_v2.PNG]]
 
 
-**NOTICE:**  Known constraint - The first column in the table, 'Sample Name' can sometimes appear shorter than the rest of the table due to rendering issue. To fix this, please click on the table header and the fixed sample column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG) 
+**NOTICE:**  Known constraint - The first column in the table, 'Sample Name' can sometimes appear shorter than the rest of the table due to rendering issue. To fix this, please click on the table header and the column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG) 
  
 ### Sorting Samples     
 If you choose to Display to Screen, click on table headers to sort your samples by that column. Use 'Sample Sort' Column to correctly sort your samples by number
@@ -321,4 +321,8 @@ FAQ will come with a few basic questions but will need to be updated to suit the
 
 * No Sequencing submission update - Currently there is no form to update past sequencing submission info        
 
-* Please note that MetaLIMS is not currently mobile ready and may respond peculiarly in smaller screen sizes
+* Please note that MetaLIMS is not currently mobile ready and may respond peculiarly in smaller screen sizes    
+
+* MetaLIMS currently plays well with Chrome, Firefox, and Microsoft Edge    
+
+* **NOTICE:**  Known constraint - The first column in the table, 'Sample Name' can sometimes appear shorter than the rest of the table due to rendering issue. To fix this, please click on the table header and the column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG) 
