@@ -161,13 +161,16 @@ Open connection.php with your favorite text editor and replace the content with 
 
 <?php $dbc=@mysqli_connect('localhost','metalims_test','[password]','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());mysqli_query($dbc, "SET SESSION sql_mode = ''"); ?>   
 
-Be sure to replace [password] with your new password which you placed in your .sql file    
+Be sure to replace [password] with your new password which you placed in your .sql and save file    
 
 Go to http://[myipaddress]/[path from document root to metalims folder]/MetaLIMS/login.php  
-
 Ex: http://localhost/MetaLIMS/login.php 
 
-Login page should now display
+Login page should now display.    
+
+
+
+_Note: MetaLIMS plays well with Chrome, Firefox, and Microsoft Edge_    
 
 Use default logins below to login and view pre-populated demo. Reference [MetaLIMS v2.0 Manual For Admin](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Admin) and [MetaLIMS v2.0 Manual For Basic Usage](https://github.com/cheinle/MetaLIMS/wiki/MetaLIMS-v2.0-Manual-For-Basic-Usage) for more details and instructions.    
        
@@ -202,11 +205,14 @@ Open connection.php with your favorite text editor and replace the content with 
 
 <?php $dbc=@mysqli_connect('localhost','metalims','[password]','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query($dbc, "SET SESSION sql_mode = ''"); ?>   
 
-Be sure to replace [password] with your new password which you placed in your .sql file    
+Be sure to replace [password] with your new password which you placed in your .sql and save file    
 
 Go to http://[myipaddress]/[path from document root to metalims folder]/MetaLIMS/login.php  
+Ex: http://localhost/MetaLIMS/login.php       
 
-Ex: http://localhost/MetaLIMS/login.php 
+
+_Note: MetaLIMS plays well with Chrome, Firefox, and Microsoft Edge_    
+
 
 Login page should now display
 
