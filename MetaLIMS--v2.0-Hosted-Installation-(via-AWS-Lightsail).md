@@ -20,7 +20,7 @@ _Note: Installation scripts requires sudo user privileges to run. This requireme
 * [Install LAMP Stack](#install-lamp-stack)        
 * [Install MetaLIMS](#install-metalims)    
 
-Both scripts assume installation of PHP5 (Ubuntu14) and PHP7 (Ubuntu 16) and the most current version of sendmail.
+Both scripts assume installation of PHP5 (Ubuntu14) and PHP7 (Ubuntu 16) and the most current version of sendmail    
 
 ------------------------------------------------------------------------------------------
 
