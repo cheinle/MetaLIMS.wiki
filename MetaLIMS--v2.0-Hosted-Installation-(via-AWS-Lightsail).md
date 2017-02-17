@@ -253,7 +253,7 @@ Notice here you will get a warning. However, this is ok and expected This happen
 
 
 Click the advanced option in the browser and click that it is ok to proceed. 
-_If on Firefox, click advanced button and click to add ip to list of exceptions. If IE , click option to continue to website_     
+_If on Firefox, click advanced button and click to add ip to list of exceptions. If Microsoft Edge , click option to continue to website_     
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/apache_ssl_not_private2.PNG]]
 
@@ -344,10 +344,15 @@ _Note: You may receive warnings '[Warning] Using a ...' at the end of the script
 
 *    View MetaLIMS
 
-Using Public IP address found on your instance main page, go to your browser and type - 
+Using Public IP address found on your instance main page, go to your browser and type -       
+http://[public ip]/MetaLIMS/login.php     
+
+
+_Note: MetaLIMS plays well with Chrome, Firefox, and Microsoft Edge_    
+
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/public_ip.PNG]]    
 
-http://[public ip]/MetaLIMS/login.php   
+ 
 
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/lightsail/view_in_browser.PNG]]
 
