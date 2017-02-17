@@ -91,8 +91,10 @@ Choose if you would like to display the results to the screen or if you would li
 [[https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/query_samples_v2.PNG]]
 
 
+**NOTICE:**  Known constraint - fixed sample name column can sometimes appear shorter than the rest of the table due rendering issue. To fix this, please click on the table header and the fixed sample column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG) 
+ 
 ### Sorting Samples     
-If you choose to Display to Screen, click on headers to sort your samples by that column. Use 'Sample Sort' Column to correctly sort your samples by number
+If you choose to Display to Screen, click on table headers to sort your samples by that column. Use 'Sample Sort' Column to correctly sort your samples by number
 
 <image>
 
