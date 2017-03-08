@@ -68,7 +68,7 @@ Blank-Sterilization sample types are currently are set to have no sampling durat
 MetaLIMS is not completely mobile ready. We hope to have this finalized in the next formal Github release    
 
 Fixed column misalignment - The first column in the table, 'Sample Name', can sometimes appear shorter than the rest of the table due to rendering issues of Datatables,fixed-columns. To fix this, users must click on the table header and the column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG)     
-\*\*Update: Fix for this issue will be in next formal release\*\*     
+\*\*Update: A formal fix for this issue has been found and will be included in next release\*\*       
 
 # Disclaimer
 All MetaLIMS users are responsible for their own data security. Please take any necessary extra precautions to reduce the inherent risk involved with database exposure to the internet such as SQLi and xxs attacks. MetaLIMS utilizes prepared statements and htmlspecialchars to help protect against these attacks. However, MetaLIMS has been created for a closed internet connection and has not been rigorously tested against these types of attacks. Please backup all database information as needed.
