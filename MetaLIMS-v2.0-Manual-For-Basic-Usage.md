@@ -325,4 +325,5 @@ FAQ will come with a few basic questions but will need to be updated to suit the
 
 * MetaLIMS currently plays well with Chrome, Firefox, and Microsoft Edge    
 
-* **NOTICE:**  Known constraint - The first column in the table, 'Sample Name' can sometimes appear shorter than the rest of the table due to rendering issue. To fix this, please click on the table header and the column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG) 
+* **NOTICE:**  Known constraint - The first column in the table, 'Sample Name' can sometimes appear shorter than the rest of the table due to rendering issue. To fix this, please click on the table header and the column will re-align properly with the table.  [View Example](https://raw.githubusercontent.com/cheinle/MetaLIMS/master/images/wiki/user/misalign.PNG)     
+\*\*Update: Fix for this issue will be in next formal release\*\*     
