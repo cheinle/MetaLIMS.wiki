@@ -3,7 +3,8 @@
 \#Usage: source metalims.sh    
 \#Installs MetaLIMS from github repository. Installs sendmail    
 \#Assumes a version of Ubuntu. 
-\#Platform options ubuntu14 and ubunt16 assume you have php5 and php7 respectively           
+\#Platform options ubuntu14 and ubunt16 assume you have php5 and php7 respectively       
+\#Requires git --version 1.8 or greater    
 
 \#Install sendmail    
 sudo apt-get install sendmail    
@@ -41,7 +42,8 @@ cd $webroot
 
 \#Get MetaLIMS2.0 from github   
 sudo apt-get install git     
-sudo git clone https://github.com/cheinle/MetaLIMS.git  
+\#Store git files in separate directory in home directory     
+sudo git clone https://github.com/cheinle/MetaLIMS.git --separate-git-dir=/home/ubuntu/metalims_git       
 cd MetaLIMS       
 sudo git checkout v2.0      
 
