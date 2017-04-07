@@ -42,10 +42,11 @@ cd $webroot
 
 \#Get MetaLIMS2.0 from github   
 sudo apt-get install git     
-\#Store git files in separate directory in home directory     
-sudo git clone https://github.com/cheinle/MetaLIMS.git --separate-git-dir=/home/ubuntu/metalims_git       
+\#Store git files in separate directory (One level up from webroot). Only download desired branch       
+sudo git clone --single-branch https://github.com/cheinle/MetaLIMS.git --separate-git-dir=../separate_git_directory             
 cd MetaLIMS       
 sudo git checkout v2.0      
+
 
 \#Chamge folder permissions for download files.Change file ownership to apache/php user for ubuntu    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/sequencing/sequencing_form.xlsx    
