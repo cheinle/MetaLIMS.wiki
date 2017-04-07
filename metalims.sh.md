@@ -73,17 +73,18 @@ fi
 \#Check if installing demo version or regular    
 read -p "Would you like to install MetaLIMS Demo?[Y/N]: " demo    
 if [ "$demo" = "Y" ]; then    
-\#Create MetaLIMS db and user    
+\#Create MetaLIMS db and user for demo    
 mysql --user="root" --password="$password" --execute="source metalims_demo.sql"    
 
-\#Change MetaLIMS db password    
+\#Change MetaLIMS db password         
 read -s -p "Please enter a new metalims mysql db password : " new_password    
 mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'metalims_test'@'localhost' = PASSWORD('$new_password');FLUSH PRIVILEGES;"    
 
 \#Create connection.php and edit database_connection.php. Remove strict mode    
 config_path=$(pwd)    
-echo "<?php \$dbc =@mysqli_connect('localhost','metalims_test','$new_password','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\$dbc, \"SET SESSION sql_mode = ''\"); ?>" | sudo tee connection.php > /dev/null    
-echo "<?php include('$config_path/connection.php');?>" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
+echo "\<?php \$dbc =@mysqli_connect('localhost','metalims_test','$new_password','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\$dbc, \"SET SESSION sql_mode = ''\"); ?\>" | sudo tee connection.php > /dev/null    
+echo "\<?php include('$config_path/connection.php');?\>" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
+             
 else    
 \#Create MetaLIMS db and user    
 mysql --user="root" --password="$password" --execute="source metalims_empty.sql"    
@@ -94,7 +95,7 @@ mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'metalims
 
 \#Create connection.php and edit database_connection.php. Remove strict mode    
 config_path=$(pwd)    
-echo "<?php \$dbc =@mysqli_connect('localhost','metalims','$new_password','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\$dbc, \"SET SESSION sql_mode = ''\"); ?>" | sudo tee connection.php > /dev/null    
-echo "<?php include('$config_path/connection.php');?>" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
+echo "\<?php \$dbc =@mysqli_connect('localhost','metalims','$new_password','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\$dbc, \"SET SESSION sql_mode = ''\"); ?\>" | sudo tee connection.php > /dev/null    
+echo "\<?php include('$config_path/connection.php');?>\" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
 fi    
 
