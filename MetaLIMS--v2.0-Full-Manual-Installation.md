@@ -61,9 +61,11 @@ If using Centos:
 >sudo yum install git      
           
 Download MetaLIMS from Github (checkout v2.0)  
->sudo git clone https://github.com/cheinle/MetaLIMS.git         
+>sudo git clone --single-branch https://github.com/cheinle/MetaLIMS.git --separate-git-dir=../seperate_git_directory             
 >cd MetaLIMS        
 >sudo git checkout v2.0      
+
+_This git clone command allows uses to only download the desired branch and also stores any git directories outside of webroot. Command assumes that you are cloning into your base webroot directory_
 
 ### Set paths for MetaLIMS by telling it where you put your MetaLIMS folder (Optional)
 If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it. If you are placing the MetaLIMS folder in the top level of the document root directory, then skip to next step on "Separate ‘Important Accessories.zip’ from files and remove from webroot".    
