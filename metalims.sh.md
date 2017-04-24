@@ -45,7 +45,7 @@ sudo apt-get install git
 \#Store git files in separate directory (One level up from webroot). Only download desired branch       
 sudo git clone --single-branch https://github.com/cheinle/MetaLIMS.git --separate-git-dir=../separate_git_directory             
 cd MetaLIMS       
-sudo git checkout v2.0      
+sudo git checkout v2.1      
 
 
 \#Chamge folder permissions for download files.Change file ownership to apache/php user for ubuntu    
