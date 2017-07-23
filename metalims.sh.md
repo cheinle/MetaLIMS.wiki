@@ -85,7 +85,8 @@ config_path=$(pwd)
 echo "\<?php \\$dbc =@mysqli_connect('localhost','metalims_test','$new_password','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\\$dbc, \\"SET SESSION sql_mode = ''\\"); ?\>" | sudo tee connection.php > /dev/null    
 echo "\<?php include('$config_path/connection.php');?\>" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
 
-sudo chown -R www-data:www-data $outside_webroot/connection.php   
+sudo chown -R www-data:www-data $outside_webroot/metalims_config/connection.php
+sudo chmod o-r $outside_webroot/metalims_config/connection.php    
             
 else    
 \#Create MetaLIMS db and user    
@@ -100,7 +101,8 @@ config_path=$(pwd)
 echo "\<?php \\$dbc =@mysqli_connect('localhost','metalims','$new_password','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\\$dbc, \\"SET SESSION sql_mode = ''\\"); ?\>" | sudo tee connection.php > /dev/null    
 echo "\<?php include('$config_path/connection.php');?>\" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
 
-sudo chown -R www-data:www-data $outside_webroot/connection.php
+sudo chown -R www-data:www-data $outside_webroot/metalims_config/connection.php 
+sudo chmod o-r $outside_webroot/metalims_config/connection.php 
 
 fi    
 
