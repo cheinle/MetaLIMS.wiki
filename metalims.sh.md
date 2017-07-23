@@ -48,7 +48,7 @@ cd MetaLIMS
 sudo git checkout v2.1      
 
 
-\#Chamge folder permissions for download files.Change file ownership to apache/php user for ubuntu    
+\#Change folder permissions for download files.Change file ownership to apache/php user for ubuntu    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/sequencing/sequencing_form.xlsx    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/query_samples/metalims_export.txt    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/query_samples/metalims_user_created_export.txt    
@@ -80,11 +80,13 @@ mysql --user="root" --password="$password" --execute="source metalims_demo.sql"
 read -s -p "Please enter a new metalims mysql db password : " new_password    
 mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'metalims_test'@'localhost' = PASSWORD('$new_password');FLUSH PRIVILEGES;"    
 
-\#Create connection.php and edit database_connection.php. Remove strict mode    
+\#Create connection.php and edit database_connection.php. Remove strict mode. Change permissions on connection.php    
 config_path=$(pwd)    
 echo "\<?php \\$dbc =@mysqli_connect('localhost','metalims_test','$new_password','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\\$dbc, \\"SET SESSION sql_mode = ''\\"); ?\>" | sudo tee connection.php > /dev/null    
 echo "\<?php include('$config_path/connection.php');?\>" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
-             
+
+sudo chown -R www-data:www-data $outside_webroot/connection.php   
+            
 else    
 \#Create MetaLIMS db and user    
 mysql --user="root" --password="$password" --execute="source metalims_empty.sql"    
@@ -97,5 +99,8 @@ mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'metalims
 config_path=$(pwd)    
 echo "\<?php \\$dbc =@mysqli_connect('localhost','metalims','$new_password','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\\$dbc, \\"SET SESSION sql_mode = ''\\"); ?\>" | sudo tee connection.php > /dev/null    
 echo "\<?php include('$config_path/connection.php');?>\" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
+
+sudo chown -R www-data:www-data $outside_webroot/connection.php
+
 fi    
 
