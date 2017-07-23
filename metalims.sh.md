@@ -56,12 +56,12 @@ sudo chown -R www-data:www-data $webroot/MetaLIMS/labels/metalims_labels.txt
 
 \#Move Important_Accessories.zip outside of web root    
 cd $outside_webroot/    
-sudo mkdir metalims_config    
+sudo mkdir metalims_config   
 cd metalims_config/    
 sudo mv $webroot/MetaLIMS/Important_Accessories.zip $outside_webroot/metalims_config/.    
 sudo apt-get install unzip    
 sudo unzip Important_Accessories.zip    
-sudo rm Important_Accessories.zip    
+sudo rm Important_Accessories.zip     
 
 \#Get bitnami password or prompt user for mysql password    
 if [ "$platform" = "bitnami" ]; then    
@@ -84,10 +84,7 @@ mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'metalims
 config_path=$(pwd)    
 echo "\<?php \\$dbc =@mysqli_connect('localhost','metalims_test','$new_password','metalims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\\$dbc, \\"SET SESSION sql_mode = ''\\"); ?\>" | sudo tee connection.php > /dev/null    
 echo "\<?php include('$config_path/connection.php');?\>" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
-
-sudo chown -R root:www-data $outside_webroot/metalims_config/connection.php     
-sudo chmod o-r $outside_webroot/metalims_config/connection.php    
-            
+         
 else    
 \#Create MetaLIMS db and user    
 mysql --user="root" --password="$password" --execute="source metalims_empty.sql"    
@@ -100,9 +97,6 @@ mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'metalims
 config_path=$(pwd)    
 echo "\<?php \\$dbc =@mysqli_connect('localhost','metalims','$new_password','metalims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\\$dbc, \\"SET SESSION sql_mode = ''\\"); ?\>" | sudo tee connection.php > /dev/null    
 echo "\<?php include('$config_path/connection.php');?>\" | sudo tee $webroot/MetaLIMS/database_connection.php > /dev/null    
-
-sudo chown -R root:www-data $outside_webroot/metalims_config/connection.php       
-sudo chmod o-r $outside_webroot/metalims_config/connection.php 
 
 fi    
 
