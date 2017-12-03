@@ -52,7 +52,8 @@ sudo git checkout v2.1
 sudo chown -R www-data:www-data $webroot/MetaLIMS/sequencing/sequencing_form.xlsx    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/query_samples/metalims_export.txt    
 sudo chown -R www-data:www-data $webroot/MetaLIMS/query_samples/metalims_user_created_export.txt    
-sudo chown -R www-data:www-data $webroot/MetaLIMS/labels/metalims_labels.txt    
+sudo chown -R www-data:www-data $webroot/MetaLIMS/labels/metalims_labels.txt  
+sudo chown -R www-data:www-data $webroot/MetaLIMS/admin_tools/uploads/       
 
 \#Move Important_Accessories.zip outside of web root    
 cd $outside_webroot/    
