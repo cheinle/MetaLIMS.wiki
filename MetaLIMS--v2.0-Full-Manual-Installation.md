@@ -140,6 +140,7 @@ Replace [path to webroot] with the path to your webroot dirctory. For our exampl
 > sudo chown -R www-data:www-data [path to webroot]/query_samples/metalims_export.txt    
 > sudo chown -R www-data:www-data [path to webroot]/query_samples/metalims_user_created_export.txt    
 > sudo chown -R www-data:www-data [path to webroot]/labels/metalims_labels.txt    
+> sudo chown -R www-data:www-data [path to webroot]/admin_tools/uploads/            
 
 
 # Upload Database Structure
